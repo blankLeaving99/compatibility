@@ -1,0 +1,46 @@
+{
+  "_daily": {
+    "streak": 1,
+    "last_date": "2026-04-28",
+    "history": [
+      {
+        "date": "2026-04-28",
+        "answer": "你好",
+        "question": "今天最让你失望的一刻？"
+      }
+    ]
+  },
+  "_settings": {
+    "theme": "pink",
+    "sound": false,
+    "font_scale": 1.0,
+    "claude_api_key": "",
+    "claude_model": "claude-3-5-haiku-20241022"
+  },
+  "_achievements": {
+    "dark_mode": "2026-04-28T23:58:50",
+    "first_test": "2026-04-29T00:00:55",
+    "zodiac_done": "2026-04-29T00:00:55"
+  },
+  "_profile": {
+    "name": "我"
+  },
+  "zodiac": {
+    "z1": "白羊座",
+    "z2": "狮子座",
+    "score": 85,
+    "comment": "非常契合，能彼此理解和欣赏 🌟"
+  },
+  "_history": [
+    {
+      "ts": "2026-04-29T00:00:55",
+      "test": "zodiac",
+      "data": {
+        "z1": "白羊座",
+        "z2": "狮子座",
+        "score": 85,
+        "comment": "非常契合，能彼此理解和欣赏 🌟"
+      }
+    }
+  ]
+}

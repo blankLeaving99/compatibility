@@ -51,3 +51,4 @@ testAPI/
 ## 💾 数据存储
 
 测试结果保存在用户目录下：`%USERPROFILE%\.personality_suite\results.json`，可在主界面点击「清除所有结果」按钮重置。
+# compatibility
